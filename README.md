@@ -12,7 +12,7 @@ Because I believe data analysis should be treated with the same rigor as softwar
 
 While this repository hosts my static resume, it represents my approach to work—I don't just "do" Excel; I build scalable workflows using **SQL, Python, and Cloud tech**.
 
-### 📄 [Download My Resume (PDF)](./Hara_Bhuvan_Choula_Resume.pdf)
+### 📄 [Download My Resume (PDF)](https://github.com/harabhuvan001/Resume/blob/main/Resume.pdf)
 *(Click above to view the full document)*
 
 ---
